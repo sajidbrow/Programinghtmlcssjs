@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Datalist</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: rgb(237, 168, 168);
+        }
+        h2{
+            margin-left: 10px;
+        }
+        ul {
+            list-style-type: none;
+            background-color: black;
+            color: white;
+        }
+
+        ul li {
+            display: inline-block;
+            padding: 10px;
+
+        }
+
+        ul li:hover {
+            background-color: green;
+            color: white;
+        }
+
+        .dropdown {
+            display: none;
+        }
+
+        ul li:hover .dropdown {
+            display: block;
+            position: absolute;
+            margin-left: -0.29cm;
+            margin-top: 0.27cm
+        }
+
+        .dropdown ul {
+            margin: 0;
+            padding: 0;
+        }
+
+        .dropdown ul li {
+            display: block;
+        }
+         .dropdown  ul li:hover .dropdown2 {
+            display: block;
+            position: absolute;
+            margin-left: 3.7cm;
+            margin-top: -0.75cm
+        }
+        .dropdown2 {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>Dropdown</h2>
+    <ul>
+        <li>Home</li>
+        <li>About us</li>
+        <li>Courses
+            <div class="dropdown">
+                <ul>
+                    <li>Spoken</li>
+                    <li>Computer software
+                        <div class="dropdown2">
+                            <ul>
+                                <li>BCA</li>
+                                <li>DCA</li>
+                                <li>CCC</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>Computer Hardware</li>
+                    <li>Coaching</li>
+                </ul>
+            </div>
+        </li>
+        <li>Contact us</li>
+    </ul>
+</body>
+
+</html>

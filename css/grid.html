@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <style>
+      .container {
+        height: 600px;
+        width: 100%;
+        background-color: mediumseagreen;
+        display: grid;
+        grid-template-columns: 2fr 1fr 2fr;
+        grid-template-rows: 100px 200px 100px 90px 100px;
+      }
+      .box {
+        border: 2px solid black;
+        box-shadow: 3px 3px rgb(36, 26, 26);
+        border: 5px solid black;
+        text-align: center;
+        align-items: center;
+        align-content: center;
+        margin: 10px;
+        font-weight: bold;
+      }
+      .box1 {
+        background-color: blue;
+        grid-column-start: 1;
+        grid-column-end: 4;
+        grid-row-start: 1;
+        grid-row-end: 2;
+      }
+      .box2 {
+        background-color: aqua;
+        grid-column: 1/2;
+        grid-row: 2/4;
+      }
+      .box3 {
+        background-color: blueviolet;;
+        grid-column: 2/4;
+        grid-row: 2/3;
+      }
+      .box4 {
+        background-color: blueviolet;;
+        grid-column: 2/3;
+        grid-row: 3/4;
+        height: 70px;
+        width: 400px;
+      }
+      .box5 {
+        background-color: blueviolet;;
+        grid-column: 3/4;
+        grid-row: 3/4;
+      }
+      .box6 {
+        background-color: blue;
+        grid-column: 1/4;
+        grid-row: 4/5;
+      }
+      /* .box7{
+            background-color: aqua;
+        }
+        .box8{
+            background-color: brown;
+        }
+        .box9{
+            background-color: burlywood;
+        } */
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box box1">Header</div>
+      <div class="box box2">Sidebar</div>
+      <div class="box box3">Content-1</div>
+      <div class="box box4">Content-2</div>
+      <div class="box box5">Content-3</div>
+      <div class="box box6">Footer</div>
+      <!-- <div class="box box7">box7</div>
+        <div class="box box8">box8</div>
+        <div class="box box9">box9</div> -->
+    </div>
+  </body>
+</html>

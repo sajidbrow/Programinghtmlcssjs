@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <style>
+      .container {
+        height: 205px;
+        width: 70px;
+        margin: 50px;
+        background-color: black;
+        border: 4px solid grey;
+        border-radius: 5pc;
+        padding: 15px;
+      }
+      .first {
+        height: 60px;
+        border: 1px solid black;
+        border-radius: 50%;
+        margin: 5px;
+        box-shadow: 0 0 5px rgb(227, 236, 227);
+        animation-name: redd;
+        animation-duration: 4s;
+        animation-delay: 4s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+      }
+      .second {
+        height: 60px;
+        border: 1px solid black;
+        border-radius: 50%;
+        margin: 5px;
+        box-shadow: 0 0 5px rgb(227, 236, 227);
+        animation-name: yello;
+        animation-duration: 4s;
+        animation-delay: 4s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+      }
+
+      .thired {
+        height: 60px;
+        border: 1px solid black;
+        border-radius: 50%;
+        margin: 5px;
+        box-shadow: 0 0 5px rgb(227, 236, 227);
+        animation-name: gree;
+        animation-duration: 4s;
+        animation-delay: 4s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+      }
+      @keyframes redd {
+        0% {
+          background-color: black;
+        }
+        33.3% {
+          background-color: red;
+          box-shadow: 0 0 20px red;
+        }
+      }
+      @keyframes yello {
+        33.3% {
+          background-color: black;
+        }
+        66.7% {
+          background-color: yellow;
+          box-shadow: 0 0 20px yellow;
+        }
+      }
+      @keyframes gree {
+        66.7% {
+          background-color: black;
+        }
+        100% {
+          background-color: green;
+          box-shadow: 0 0 20px green;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="first"></div>
+      <div class="second"></div>
+      <div class="thired"></div>
+    </div>
+  </body>
+</html>

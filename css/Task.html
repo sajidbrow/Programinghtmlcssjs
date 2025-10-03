@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        .logo{
+            margin: 10px;
+            color: white;
+        }
+      .navbar {
+        background-color: blueviolet;
+        display: flex;
+        gap: 50%;
+        color: white;
+      }
+      .nav-link {
+        list-style-type: none;
+        display: flex;
+        gap: 50px;
+        color: white;
+        padding: 20px;
+        /* margin-top: 30px; */
+        justify-content: space-between;
+        align-items: center;
+       
+      }
+      a {
+        text-decoration: none;
+        color: white;
+      }
+     
+      .cards {
+        background-color: rgb(84, 77, 77);
+        width: 20%;
+        height: 300px;
+        margin-left: 50px;
+        margin-top: 50px;
+
+      }
+      .cardhead {
+        display: flex;
+        gap: 30%;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        height: 40px;
+        background-color: blueviolet;
+      }
+      .cardsnave {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 20px;
+      }
+      .cardsnave div {
+        margin: 10px;
+      }
+      .header {
+        display: flex;
+        
+      }
+      .content{
+        margin-top: 150px;
+        margin-left: 20px;
+        /* line-height: 30px; */
+        color: blue;
+      }
+      .content div{
+        background-color: blue;
+        color: white;
+        padding-left:5px;
+        padding-right: 5px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="logo">
+        <h1><span>DesignX</span></h1>
+      </div>
+      <ul class="nav-link">
+        <li><a href="">Home</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Services</a></li>
+        <li><a href="">Contact</a></li>
+        <li><a href="">Facebook</a></li>
+      </ul>
+    </div>
+    <div class="header">
+      <div class="cards">
+        <div class="cardhead">
+          <div>DesignX</div>
+          <div><i class="fa-solid fa-bars"></i></div>
+        </div>
+        <div class="cardsnave">
+          <div><a href="">Home</a></div>
+          <div><a href="">About</a></div>
+          <div><a href="">Services</a></div>
+          <div><a href="">Contact</a></div>
+          <div><a href="">Facebook</a></div>
+        </div>
+      </div>
+      <div class="content">
+            <h3 style=" font-size: 20px;">RESPONSIVE</h3>
+            <h2  style=" font-size: 30px;">NAVIGATION BAR</h2>
+            <div><h1 >HTML AND CSS ONLY</h1></div>
+        </div>
+
+    </div>
+  </body>
+</html>

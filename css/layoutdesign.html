@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .angry-grid {
+        display: grid;
+
+        grid-template-rows: 100px 100px 200px 200px 90px 100px;
+        grid-template-columns: 200px 500px 500px;
+        justify-content: center;
+        gap: 10px;
+        height: 100%;
+      }
+
+      #item-0 {
+        background-color: orange;
+        grid-row-start: 1;
+        grid-column-start: 1;
+
+        grid-row-end: 4;
+        grid-column-end: 2;
+        border-radius: 10px;
+        color: white;
+      }
+      #item-1 {
+        background-color: blueviolet;
+        grid-row-start: 1;
+        grid-column-start: 2;
+
+        grid-row-end: 2;
+        grid-column-end: 4;
+        border-radius: 10px;
+        color: white;
+      }
+      #item-2 {
+        background-color: #d9e4ec;
+        grid-row-start: 2;
+        grid-column-start: 2;
+
+        grid-row-end: 3;
+        grid-column-end: 3;
+        border-radius: 10px;
+      }
+      #item-3 {
+        background-color: #797c78;
+        grid-row-start: 2;
+        grid-column-start: 3;
+
+        grid-row-end: 3;
+        grid-column-end: 4;
+        border-radius: 10px;
+      }
+      #item-4 {
+        background-color: #91928d;
+        grid-row-start: 3;
+        grid-column-start: 3;
+
+        grid-row-end: 4;
+        grid-column-end: 4;
+        border-radius: 10px;
+      }
+      #item-5 {
+        background-color: #d4e7a3;
+        grid-row-start: 3;
+        grid-column-start: 2;
+
+        grid-row-end: 4;
+        grid-column-end: 3;
+        border-radius: 10px;
+      }
+      #item-6 {
+        background-color: #09f5a6;
+        grid-row-start: 4;
+        grid-column-start: 1;
+
+        grid-row-end: 5;
+        grid-column-end: 2;
+        border-radius: 10px;
+      }
+      #item-7 {
+        background-color: #0fce5c;
+        grid-row-start: 4;
+        grid-column-start: 2;
+
+        grid-row-end: 5;
+        grid-column-end: 3;
+        border-radius: 10px;
+      }
+      #item-8 {
+        background-color: #fb5d85;
+        grid-row-start: 5;
+        grid-column-start: 1;
+
+        grid-row-end: 6;
+        grid-column-end: 4;
+        border-radius: 10px;
+      }
+      .box {
+        align-content: center;
+        text-align: center;
+      }
+      .box:hover {
+        transform: translateY(-5px);
+        transition-duration: 0.5s;
+      }
+      .box ul {
+        list-style: none;
+        text-align: center;
+        padding-right: 50px;
+        margin-top: 1px;
+      }
+      #header {
+        background-color: darkslategrey;
+        grid-column: 1/4;
+        grid-row: 1/2;
+        height: 100px;
+        width: 1216px;
+        margin-left: 35px;
+        border-radius: 15px;
+        margin-bottom: 10px;
+        justify-content: center;
+        align-content: center;
+        text-align: center;
+    </style>
+  </head>
+  <body>
+    <div id="header" class="box">Header</div>
+
+    <div class="angry-grid">
+      <div id="item-0" class="box">
+        Sidebar Menu
+        <ul>
+          <li>-Home</li>
+          <li>-About</li>
+          <li>-Service</li>
+          <li>-Contact</li>
+        </ul>
+      </div>
+      <div id="item-1" class="box">
+        Main Content Area <br />
+        Welcome to my website! This is the main Content Section
+      </div>
+      <div id="item-2" class="box">Section-1 Lattest News</div>
+      <div id="item-3" class="box">Featured Product</div>
+      <div id="item-4" class="box">Testimonials</div>
+      <div id="item-5" class="box">Section-4 Gallery</div>
+      <div id="item-6" class="box">Section-5 Blog Post</div>
+      <div id="item-7" class="box">Section-6 Content Info</div>
+      <div id="item-8" class="box">Footer</div>
+    </div>
+  </body>
+</html>

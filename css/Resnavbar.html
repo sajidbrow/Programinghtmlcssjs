@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+       
+      }
+       body{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+      .logo {
+        margin: 20px;
+        font-size: 40px;
+        font-family: sans-serif;
+        color: white;
+      }
+      .navbar {
+        background-color: black;
+        display: flex;
+        color: white;
+        justify-content: space-between;
+        padding: 5px 10px;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 20px;
+        list-style: none;
+        margin-top: 30px;
+        /* font-size: 15px; */
+      }
+      a {
+        text-decoration: none;
+        color: white;
+        font-family: sans-serif;
+      }
+
+      .img1 img {
+        height: 90px;
+        width: 90px;
+        border-radius: 50%;
+      }
+
+      .bar-menu {
+        display: none;
+        font-size: 20px;
+        margin-top: 30px;
+        margin-right: 40px;
+      }
+      /* .container {
+        height: 500px;
+        width: 100%;
+        display: flex;
+        /* flex-wrap: wrap; 
+        background-color: pink;
+        justify-content: space-around;
+        align-items: center;
+        padding: 20px;
+      }
+
+      .box {
+        height: 150px;
+        width: 30%;
+        background-color: rgb(133, 90, 174);
+        text-align: center;
+        align-content: center;
+        border-radius: 15px;
+      } */
+
+      @media screen and (max-width: 550px) {
+        .bar-menu {
+          display: block;
+        }
+
+        .nav-links {
+          display: none;
+        }
+      }
+      .dropdown {
+        display: none;
+        list-style-type: none;
+        font-size: 10px;
+        line-height: 20px;
+        height: 100px;
+        background-color: blueviolet;
+        border: 2px solid;
+        border-radius: 5px;
+      }
+      i:hover .dropdown {
+        display: block;
+        position: absolute;
+      }
+      .cardscontainer{
+        display: flex;
+        flex-wrap: nowrap;
+      }
+      .cards {
+        width: 20%;
+        margin: 5px;
+        background-color: grey;
+        border-radius: 5px;
+        box-shadow: 2px 2px 10px black;
+      }
+
+      .image img {
+        width: 100%;
+        border-top-left-radius: 5px;
+        border-top-right-radius: 5px;
+      }
+      .title {
+        text-align: center;
+        padding: 5px;
+      }
+      .des {
+        text-align: center;
+        padding: 4px;
+      }
+      button {
+        margin-top: 20px;
+        margin-bottom: 20px;
+        background-color: #fff;
+        border: 1px solid black;
+        padding: 5px;
+        border-radius: 5px;
+      }
+      button:hover {
+        background-color: black;
+        color: #fff;
+        transition: 0.5s;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="navbar">
+      <div class="logo">WEBPAGE</div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+      <div class="img1">
+        <img
+          src="../Image/image.png.jpg"
+          alt=""
+        />
+      </div>
+      <div class="bar-menu">
+        <i class="fa-solid fa-bars">
+          <ul class="dropdown">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Service</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </i>
+      </div>
+    </div>
+    <div class="cardscontainer">
+      <div class="cards">
+        <div class="image">
+          <img
+            src="https://imgs.search.brave.com/MGklTKpUrMpUjh65BzPeIywzxPpnDB8JJP3I-jFDqLk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNTA2/ODU2NjU4L3Bob3Rv/L2JlYXV0aWZ1bC1u/YXR1cmUtYXQtbW9y/bmluZy1pbi1taXN0/eS1zcHJpbmctZm9y/ZXN0LXdpdGgtc3Vu/LmpwZz9zPTYxMng2/MTImdz0wJms9MjAm/Yz01T3lLM2RvVTBI/NE9HSHVlTjFDb2Ey/cjlkZWlXeWx5X3NK/UlNkZGdSblJVPQ"
+            alt=""
+          />
+        </div>
+        <div class="title">
+          <h3>Title Name</h3>
+        </div>
+        <div class="des">
+          <p>Write your title Desc.. ..</p>
+          <button>Read More..</button>
+        </div>
+      </div>
+       <div class="cards">
+      <div class="image">
+        <img src="https://imgs.search.brave.com/pVhD6EG3Y0f1rQA-Ebtm6PlaiQJPZStzKyDLzHPgFCE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9uYXR1/cmUtd2F0ZXItZHJv/cHMtbGVhdmVzLXJh/aW5kcm9wcy1jb2xv/cmZ1bC1zY2VuZS1z/cHJpbmctYXV0dW1u/LTc2NjM3MDQwLmpw/Zw" alt="">
+      </div>
+      <div class="title">
+        <h3>Title Name</h3>
+        
+      </div>
+      <div class="des">
+        <p>Write your title Desc.. ..</p>
+        <button>Read More..</button>
+      </div>
+    </div>
+     <div class="cards">
+      <div class="image">
+        <img src="https://imgs.search.brave.com/9MJUcJwJOVQH2ISzqfIOg77KQdWqH5NaTEvEbks41JE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vcGljanVt/Ym8uY29tL3dwLWNv/bnRlbnQvdXBsb2Fk/cy9pY2VsYW5kLW5h/dHVyZS1waWNqdW1i/by1wcmVtaXVtLXN0/b2NrLXBob3Rvcy5q/cGc_dz0yODA" alt="">
+      </div>
+      <div class="title">
+        <h3>Title Name</h3>
+        
+      </div>
+      <div class="des">
+        <p>Write your title Desc.. ..</p>
+        <button>Read More..</button>
+      </div>
+    </div>
+     <div class="cards">
+      <div class="image">
+        <img src="https://imgs.search.brave.com/pWDb53KmPRaQ1g4xWBmcYZ9JxOKNbcWBWZBLMk72K6A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/d2FsbGFydHByaW50/cy5jb20uYXUvYmxv/Zy93cC1jb250ZW50/L3VwbG9hZHMvMjAx/Ny8xMC9iYXktb2Yt/ZmlyZXMtbmF0dXJl/LXBpY3R1cmVzLTEz/MjM4MzM1OS5qcGc" alt="">
+      </div>
+      <div class="title">
+        <h3>Title Name</h3>
+        
+      </div>
+      <div class="des">
+        <p>Write your title Desc.. ..</p>
+        <button>Read More..</button>
+      </div>
+    </div>
+     <div class="cards">
+      <div class="image">
+        <img src="https://imgs.search.brave.com/-FPK-fqHNwyV1NHD84oivqqMAICQBSgm0ocwN25RGlk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNTE3/MTg4Njg4L3Bob3Rv/L21vdW50YWluLWxh/bmRzY2FwZS5qcGc_/cz02MTJ4NjEyJnc9/MCZrPTIwJmM9QTYz/a29QS2FDeUl3UVdP/VEZCUldYal9Qd0Ny/UjRjRW9PdzJTOVE3/eVZsOD0" alt="">
+      </div>
+      <div class="title">
+        <h3>Title Name</h3>
+        
+      </div>
+      <div class="des">
+        <p>Write your title Desc.. ..</p>
+        <button>Read More..</button>
+      </div>
+      
+    </div>
+   
+    </div>
+     <div class="cardscontainer">
+       <div class="cards">
+        <div class="image">
+          <img
+            src="https://imgs.search.brave.com/MGklTKpUrMpUjh65BzPeIywzxPpnDB8JJP3I-jFDqLk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNTA2/ODU2NjU4L3Bob3Rv/L2JlYXV0aWZ1bC1u/YXR1cmUtYXQtbW9y/bmluZy1pbi1taXN0/eS1zcHJpbmctZm9y/ZXN0LXdpdGgtc3Vu/LmpwZz9zPTYxMng2/MTImdz0wJms9MjAm/Yz01T3lLM2RvVTBI/NE9HSHVlTjFDb2Ey/cjlkZWlXeWx5X3NK/UlNkZGdSblJVPQ"
+            alt=""
+          />
+        </div>
+        <div class="title">
+          <h3>Title Name</h3>
+        </div>
+        <div class="des">
+          <p>Write your title Desc.. ..</p>
+          <button>Read More..</button>
+        </div>
+      </div>
+       <div class="cards">
+      <div class="image">
+        <img src="https://imgs.search.brave.com/pVhD6EG3Y0f1rQA-Ebtm6PlaiQJPZStzKyDLzHPgFCE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90aHVt/YnMuZHJlYW1zdGlt/ZS5jb20vYi9uYXR1/cmUtd2F0ZXItZHJv/cHMtbGVhdmVzLXJh/aW5kcm9wcy1jb2xv/cmZ1bC1zY2VuZS1z/cHJpbmctYXV0dW1u/LTc2NjM3MDQwLmpw/Zw" alt="">
+      </div>
+      <div class="title">
+        <h3>Title Name</h3>
+        
+      </div>
+      <div class="des">
+        <p>Write your title Desc.. ..</p>
+        <button>Read More..</button>
+      </div>
+    </div>
+     <div class="cards">
+      <div class="image">
+        <img src="https://imgs.search.brave.com/9MJUcJwJOVQH2ISzqfIOg77KQdWqH5NaTEvEbks41JE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vcGljanVt/Ym8uY29tL3dwLWNv/bnRlbnQvdXBsb2Fk/cy9pY2VsYW5kLW5h/dHVyZS1waWNqdW1i/by1wcmVtaXVtLXN0/b2NrLXBob3Rvcy5q/cGc_dz0yODA" alt="">
+      </div>
+      <div class="title">
+        <h3>Title Name</h3>
+        
+      </div>
+      <div class="des">
+        <p>Write your title Desc.. ..</p>
+        <button>Read More..</button>
+      </div>
+    </div>
+     <div class="cards">
+      <div class="image">
+        <img src="https://imgs.search.brave.com/pWDb53KmPRaQ1g4xWBmcYZ9JxOKNbcWBWZBLMk72K6A/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/d2FsbGFydHByaW50/cy5jb20uYXUvYmxv/Zy93cC1jb250ZW50/L3VwbG9hZHMvMjAx/Ny8xMC9iYXktb2Yt/ZmlyZXMtbmF0dXJl/LXBpY3R1cmVzLTEz/MjM4MzM1OS5qcGc" alt="">
+      </div>
+      <div class="title">
+        <h3>Title Name</h3>
+        
+      </div>
+      <div class="des">
+        <p>Write your title Desc.. ..</p>
+        <button>Read More..</button>
+      </div>
+    </div>
+     <div class="cards">
+      <div class="image">
+        <img src="https://imgs.search.brave.com/-FPK-fqHNwyV1NHD84oivqqMAICQBSgm0ocwN25RGlk/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5pc3RvY2twaG90/by5jb20vaWQvNTE3/MTg4Njg4L3Bob3Rv/L21vdW50YWluLWxh/bmRzY2FwZS5qcGc_/cz02MTJ4NjEyJnc9/MCZrPTIwJmM9QTYz/a29QS2FDeUl3UVdP/VEZCUldYal9Qd0Ny/UjRjRW9PdzJTOVE3/eVZsOD0" alt="">
+      </div>
+      <div class="title">
+        <h3>Title Name</h3>
+        
+      </div>
+      <div class="des">
+        <p>Write your title Desc.. ..</p>
+        <button>Read More..</button>
+      </div>
+      
+    </div>
+    </div> 
+  </body>
+</html>
